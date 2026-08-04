@@ -1,0 +1,61 @@
+.modern-slider {
+  width: 100%;
+  padding: 40px 0;
+  background: linear-gradient(to bottom right, #f8f9fa, #e9ecef);
+}
+
+.slider-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.slider-image {
+  width: 500px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.caption-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 30px 40px;
+  max-width: 400px;
+  text-align: left;
+  transition: all 0.4s ease;
+}
+
+.caption-card h3 {
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #343a40;
+}
+
+.caption-card p {
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.caption-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.theme-btn {
+  background-color: #ffb703;
+  border: none;
+  font-weight: 600;
+  padding: 10px 25px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.theme-btn:hover {
+  background-color: #fb8500;
+  transform: translateY(-2px);
+}
